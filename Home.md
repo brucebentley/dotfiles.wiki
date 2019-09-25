@@ -19,14 +19,10 @@
 
 ## Author
 
-<p>
-    <a href="https://twitter.com/bruce_bentley" alt="Follow @bruce_bentley on Twitter!" style="display: block;">
-        <img src="https://secure.gravatar.com/avatar/484adc8a658a351ba4f3b0c92d2353d4?s=200" alt="Bruce Bentley">
-    </a>
-    <br/>
-    <a href="https://brucebentley.io/" alt="Personal Website" style="display: inline-block; margin: 0 30px;">Website ⟶</a>
-    &nbsp;&nbsp;
-    <a href="https://brucebentley.io/" alt="Dev Portfolio" style="display: inline-block; margin: 0 30px;">Dev Portfolio ⟶</a>
-</p>
+| [![Bruce Bentley](https://secure.gravatar.com/avatar/484adc8a658a351ba4f3b0c92d2353d4?s=200)](http://twitter.com/bruce_bentley "Follow @bruce_bentley on Twitter") |
+|:-----------------------------------------------------------------------:|
+| [Follow @bruce_bentley on Twitter ⟶](http://twitter.com/bruce_bentley/) |
+| [Website ⟶](https://brucebentley.io/)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Dev Portfolio ⟶](https://dev.brucebentley.io/) |
+
 
 [Using-Dotfiles-To-Backup-&-Restore-macOS]: https://github.com/brucebentley/dotfiles/wiki/Using-Dotfiles-To-Backup-&-Restore-macOS
